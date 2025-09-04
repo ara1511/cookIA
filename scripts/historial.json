@@ -1,0 +1,61 @@
+[
+    {
+        "fecha": "2025-09-03 20:53:00",
+        "ingredientes": [
+            "huevo",
+            "tomate"
+        ],
+        "resultados": [
+            {
+                "receta": "Huevos rancheros: Sofreír tomate picado, hacer huecos, romper huevos, tapar y cocinar hasta que cuajen las claras.",
+                "categoria": "huevos",
+                "tiempo": 15,
+                "dificultad": "medio",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Huevo frito: Calentar 1 cucharada de aceite, romper huevo con cuidado, cocinar 3-4 minutos hasta que la clara esté firme. Sazonar con sal.",
+                "categoria": "huevos",
+                "tiempo": 5,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Salsa de tomate: Sofreír ajo, agregar tomate triturado, albahaca and sal. Cocinar 15 minutos hasta espesar.",
+                "categoria": "salsas",
+                "tiempo": 20,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-03 20:59:25",
+        "ingredientes": [
+            "cebolla"
+        ],
+        "resultados": [
+            {
+                "receta": "Cebolla caramelizada: Cortar cebolla en juliana, cocinar a fuego bajo 25-30 minutos hasta dorar and caramelizar.",
+                "categoria": "guarniciones",
+                "tiempo": 35,
+                "dificultad": "medio",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Papas rústicas: Cortar papas en gajos, mezclar con cebolla, aceite and romero. Hornear 35 min a 200°C.",
+                "categoria": "guarniciones",
+                "tiempo": 40,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Tortilla de cebolla: Sofreír 1 cebolla cortada en juliana, batir con 4 huevos, cocinar como tortilla española volteando a los 5 minutos.",
+                "categoria": "huevos",
+                "tiempo": 20,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            }
+        ]
+    }
+]
