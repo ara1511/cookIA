@@ -57,5 +57,1106 @@
                 "similaridad": 0.71
             }
         ]
+    },
+    {
+        "fecha": "2025-09-10 18:17:44",
+        "ingredientes": [
+            "huevo",
+            "leche"
+        ],
+        "resultados": [
+            {
+                "receta": "Omelette clásico: Batir 3 huevos con 2 cucharadas de leche, sal y pimienta. Cocinar en sartén antiadherente 2-3 minutos por lado hasta dorar.",
+                "categoria": "huevos",
+                "tiempo": 8,
+                "dificultad": "fácil",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Huevo frito: Calentar 1 cucharada de aceite, romper huevo con cuidado, cocinar 3-4 minutos hasta que la clara esté firme. Sazonar con sal.",
+                "categoria": "huevos",
+                "tiempo": 5,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Huevo en el hoyo: Cortar círculo en centro del pan, colocar en sartén, romper huevo en el hoyo, cocinar 4 minutos por lado.",
+                "categoria": "huevos",
+                "tiempo": 10,
+                "dificultad": "fácil",
+                "similaridad": 0.5
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:19:34",
+        "ingredientes": [
+            "salmon"
+        ],
+        "resultados": [
+            {
+                "receta": "Receta de Ceviche de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-ceviche-de-salmon-78046.html"
+            },
+            {
+                "receta": "Receta de Salmón con alcaparras",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-con-alcaparras-77223.html"
+            },
+            {
+                "receta": "Receta de Poke de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-poke-de-salmon-76470.html"
+            },
+            {
+                "receta": "Cómo saber si el salmón está malo",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/articulo-como-saber-si-el-salmon-esta-malo-76365.html"
+            },
+            {
+                "receta": "Receta de Salmón a la ribereña",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-riberena-75007.html"
+            },
+            {
+                "receta": "Receta de Marmitako de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-marmitako-de-salmon-74273.html"
+            },
+            {
+                "receta": "Receta de Salmón en hojaldre",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-hojaldre-74164.html"
+            },
+            {
+                "receta": "Receta de Arroz con salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-arroz-con-salmon-73262.html"
+            },
+            {
+                "receta": "Receta de Tarta de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-tarta-de-salmon-71629.html"
+            },
+            {
+                "receta": "Receta de Puré de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-pure-de-salmon-57767.html"
+            },
+            {
+                "receta": "Receta de Salmón a la mantequilla",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-mantequilla-57547.html"
+            },
+            {
+                "receta": "Receta de Bombones de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-bombones-de-salmon-57049.html"
+            },
+            {
+                "receta": "Receta de Nigiri de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-nigiri-de-salmon-56320.html"
+            },
+            {
+                "receta": "Receta de Hamburguesas de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-hamburguesas-de-salmon-56085.html"
+            },
+            {
+                "receta": "Receta de Salmón al cava",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-cava-55882.html"
+            },
+            {
+                "receta": "Receta de Salmón a la plancha",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-plancha-55656.html"
+            },
+            {
+                "receta": "Receta de Salmón con quinoa",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-con-quinoa-53067.html"
+            },
+            {
+                "receta": "Receta de Salmón al pesto",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-pesto-53035.html"
+            },
+            {
+                "receta": "Receta de Salmón ahumado",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-ahumado-52611.html"
+            },
+            {
+                "receta": "Receta de Salmón a la miel",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-miel-31319.html"
+            },
+            {
+                "receta": "Receta de Salmon a la nata",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-nata-36990.html"
+            },
+            {
+                "receta": "Receta de Salmón al cilantro",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-cilantro-34471.html"
+            },
+            {
+                "receta": "Receta de salmon a la crema",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-crema-33707.html"
+            },
+            {
+                "receta": "Receta de Montadito de Salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-montadito-de-salmon-31789.html"
+            },
+            {
+                "receta": "Receta de Salmón Champagne",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-champagne-26544.html"
+            },
+            {
+                "receta": "Receta de Lasaña al salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-lasana-al-salmon-22404.html"
+            },
+            {
+                "receta": "Receta de Escalopes de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-escalopes-de-salmon-22207.html"
+            },
+            {
+                "receta": "Receta de Budín de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-budin-de-salmon-21986.html"
+            },
+            {
+                "receta": "Receta de Salmón en freidora de aire",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-freidora-de-aire-76612.html"
+            },
+            {
+                "receta": "Receta de Salmón en salsa verde",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-salsa-verde-75147.html"
+            },
+            {
+                "receta": "Receta de Ensalada de aguacate y salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-ensalada-de-aguacate-y-salmon-72825.html"
+            },
+            {
+                "receta": "Receta de Salmón al horno sin aceite",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-horno-sin-aceite-70524.html"
+            },
+            {
+                "receta": "Receta de Quiche de salmón y puerros",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-quiche-de-salmon-y-puerros-69609.html"
+            },
+            {
+                "receta": "Receta de Salmón a la naranja al horno",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-naranja-al-horno-67628.html"
+            },
+            {
+                "receta": "Receta de Tallarines con salsa de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-tallarines-con-salsa-de-salmon-67211.html"
+            },
+            {
+                "receta": "Receta de Salmón en papillote al horno",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-papillote-al-horno-66745.html"
+            },
+            {
+                "receta": "Receta de Paella de verduras y salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-paella-de-verduras-y-salmon-63881.html"
+            },
+            {
+                "receta": "Receta de Champiñones rellenos de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-champinones-rellenos-de-salmon-61684.html"
+            },
+            {
+                "receta": "Receta de Espaguetis con salmón y aguacate",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-espaguetis-con-salmon-y-aguacate-61277.html"
+            },
+            {
+                "receta": "Receta de Salmón al vapor en microondas",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-vapor-en-microondas-61264.html"
+            },
+            {
+                "receta": "Receta de Lasaña de berenjenas y salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-lasana-de-berenjenas-y-salmon-60987.html"
+            },
+            {
+                "receta": "Receta de Guacamole con salmón marinado",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-guacamole-con-salmon-marinado-60702.html"
+            },
+            {
+                "receta": "Receta de Sushi de salmón y Philadelphia",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-sushi-de-salmon-y-philadelphia-60587.html"
+            },
+            {
+                "receta": "Receta de Salmón al papillote con patatas",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-papillote-con-patatas-59207.html"
+            },
+            {
+                "receta": "Receta de Crepes salados de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-crepes-salados-de-salmon-59027.html"
+            },
+            {
+                "receta": "Receta de Ensalada de salmón y mango",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-ensalada-de-salmon-y-mango-58971.html"
+            },
+            {
+                "receta": "Receta de Salmón con salsa teriyaki",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-con-salsa-teriyaki-58701.html"
+            },
+            {
+                "receta": "Receta de Salmón al horno con verduras",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-horno-con-verduras-58061.html"
+            },
+            {
+                "receta": "Receta de Sándwich de salmón y aguacate",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-sandwich-de-salmon-y-aguacate-58027.html"
+            },
+            {
+                "receta": "Receta de Penne al vodka con salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-penne-al-vodka-con-salmon-57881.html"
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:19:59",
+        "ingredientes": [
+            "menudencias"
+        ],
+        "resultados": [
+            {
+                "receta": "Receta de Sancocho de gallina o pollo",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-sancocho-de-gallina-o-pollo-12181.html"
+            },
+            {
+                "receta": "Receta de Locro salteño",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-locro-salteno-77542.html"
+            },
+            {
+                "receta": "Receta de Sopa de novios",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-sopa-de-novios-75883.html"
+            },
+            {
+                "receta": "Receta de Caldo de Manguera",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-caldo-de-manguera-20775.html"
+            },
+            {
+                "receta": "Receta de Cau cau de pollo",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-cau-cau-de-pollo-76477.html"
+            },
+            {
+                "receta": "Receta de Cau cau de mondongo",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-cau-cau-de-mondongo-75114.html"
+            },
+            {
+                "receta": "Receta de Juane de la selva",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-juane-de-la-selva-75423.html"
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:21:10",
+        "ingredientes": [
+            "huevo",
+            "salmon",
+            "queso"
+        ],
+        "resultados": [
+            {
+                "receta": "Omelette de queso: Batir huevos, cocinar hasta medio cuajar, agregar queso rallado, doblar por la mitad. Servir caliente.",
+                "categoria": "huevos",
+                "tiempo": 10,
+                "dificultad": "fácil",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Omelette completo: Batir huevos, cocinar hasta medio cuajar, agregar jamón picado and queso. Doblar and servir.",
+                "categoria": "completos",
+                "tiempo": 12,
+                "dificultad": "medio",
+                "similaridad": 0.82
+            },
+            {
+                "receta": "Huevo frito: Calentar 1 cucharada de aceite, romper huevo con cuidado, cocinar 3-4 minutos hasta que la clara esté firme. Sazonar con sal.",
+                "categoria": "huevos",
+                "tiempo": 5,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:22:23",
+        "ingredientes": [
+            "leche"
+        ],
+        "resultados": [
+            {
+                "receta": "Omelette clásico: Batir 3 huevos con 2 cucharadas de leche, sal y pimienta. Cocinar en sartén antiadherente 2-3 minutos por lado hasta dorar.",
+                "categoria": "huevos",
+                "tiempo": 8,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:22:35",
+        "ingredientes": [
+            "huevo"
+        ],
+        "resultados": [
+            {
+                "receta": "Huevo frito: Calentar 1 cucharada de aceite, romper huevo con cuidado, cocinar 3-4 minutos hasta que la clara esté firme. Sazonar con sal.",
+                "categoria": "huevos",
+                "tiempo": 5,
+                "dificultad": "fácil",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Omelette clásico: Batir 3 huevos con 2 cucharadas de leche, sal y pimienta. Cocinar en sartén antiadherente 2-3 minutos por lado hasta dorar.",
+                "categoria": "huevos",
+                "tiempo": 8,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Huevo en el hoyo: Cortar círculo en centro del pan, colocar en sartén, romper huevo en el hoyo, cocinar 4 minutos por lado.",
+                "categoria": "huevos",
+                "tiempo": 10,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:22:44",
+        "ingredientes": [
+            "queso"
+        ],
+        "resultados": [
+            {
+                "receta": "Omelette de queso: Batir huevos, cocinar hasta medio cuajar, agregar queso rallado, doblar por la mitad. Servir caliente.",
+                "categoria": "huevos",
+                "tiempo": 10,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Papas gratinadas: Laminar papas, intercalar con queso and crema. Hornear 45 min a 180°C hasta dorar superficie.",
+                "categoria": "guarniciones",
+                "tiempo": 60,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Pasta cacio e pepe: Cocinar pasta, reservar agua de cocción. Mezclar con queso pecorino and pimienta negra usando el agua.",
+                "categoria": "completos",
+                "tiempo": 15,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:22:51",
+        "ingredientes": [
+            "carne"
+        ],
+        "resultados": [
+            {
+                "receta": "Bistec a la plancha: Sazonar carne con sal 30 min antes. Cocinar en plancha muy caliente 3-4 minutos por lado para término medio.",
+                "categoria": "carnes",
+                "tiempo": 15,
+                "dificultad": "fácil",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Arroz con carne: Dorar carne en cubos, agregar arroz, caldo and condimentos. Cocinar tapado 25 minutos a fuego bajo.",
+                "categoria": "completos",
+                "tiempo": 35,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Carne guisada con papas: Dorar carne, agregar papas en cubos, cebolla and caldo. Guisar 40 minutos hasta que esté tierno.",
+                "categoria": "completos",
+                "tiempo": 50,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:22:56",
+        "ingredientes": [
+            "pollo"
+        ],
+        "resultados": [
+            {
+                "receta": "Pollo a la plancha: Sazonar pechuga con sal, pimienta y ajo. Cocinar 6-7 minutos por lado en plancha caliente hasta dorar.",
+                "categoria": "carnes",
+                "tiempo": 20,
+                "dificultad": "fácil",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Arroz con pollo: Dorar pollo en trozos, agregar arroz, caldo y azafrán. Cocinar tapado 20 minutos removiendo ocasionalmente.",
+                "categoria": "completos",
+                "tiempo": 35,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Pollo salteado: Cortar pollo en tiras, saltear con brócoli, zanahoria y pimientos 12-15 minutos. Condimentar con salsa de soja.",
+                "categoria": "completos",
+                "tiempo": 25,
+                "dificultad": "medio",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:23:05",
+        "ingredientes": [
+            "pescado"
+        ],
+        "resultados": [
+            {
+                "receta": "Pescado al horno: Sazonar filete con limón, sal and hierbas. Hornear 18-20 minutos a 200°C con un chorrito de aceite.",
+                "categoria": "pescados",
+                "tiempo": 25,
+                "dificultad": "fácil",
+                "similaridad": 1.0
+            },
+            {
+                "receta": "Paella de mariscos: Sofreír pescado, agregar arroz, caldo de pescado and azafrán. Cocinar sin remover 18 minutos.",
+                "categoria": "completos",
+                "tiempo": 45,
+                "dificultad": "difícil",
+                "similaridad": 0.71
+            },
+            {
+                "receta": "Pescado al limón: Marinar pescado en limón, cocinar a la plancha 4-5 minutos por lado. Servir con limón fresco.",
+                "categoria": "pescados",
+                "tiempo": 20,
+                "dificultad": "fácil",
+                "similaridad": 0.71
+            }
+        ]
+    },
+    {
+        "fecha": "2025-09-17 02:23:10",
+        "ingredientes": [
+            "salmon"
+        ],
+        "resultados": [
+            {
+                "receta": "Receta de Ceviche de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-ceviche-de-salmon-78046.html"
+            },
+            {
+                "receta": "Receta de Salmón con alcaparras",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-con-alcaparras-77223.html"
+            },
+            {
+                "receta": "Receta de Poke de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-poke-de-salmon-76470.html"
+            },
+            {
+                "receta": "Cómo saber si el salmón está malo",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/articulo-como-saber-si-el-salmon-esta-malo-76365.html"
+            },
+            {
+                "receta": "Receta de Salmón a la ribereña",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-riberena-75007.html"
+            },
+            {
+                "receta": "Receta de Marmitako de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-marmitako-de-salmon-74273.html"
+            },
+            {
+                "receta": "Receta de Salmón en hojaldre",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-hojaldre-74164.html"
+            },
+            {
+                "receta": "Receta de Arroz con salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-arroz-con-salmon-73262.html"
+            },
+            {
+                "receta": "Receta de Tarta de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-tarta-de-salmon-71629.html"
+            },
+            {
+                "receta": "Receta de Puré de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-pure-de-salmon-57767.html"
+            },
+            {
+                "receta": "Receta de Salmón a la mantequilla",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-mantequilla-57547.html"
+            },
+            {
+                "receta": "Receta de Bombones de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-bombones-de-salmon-57049.html"
+            },
+            {
+                "receta": "Receta de Nigiri de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-nigiri-de-salmon-56320.html"
+            },
+            {
+                "receta": "Receta de Hamburguesas de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-hamburguesas-de-salmon-56085.html"
+            },
+            {
+                "receta": "Receta de Salmón al cava",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-cava-55882.html"
+            },
+            {
+                "receta": "Receta de Salmón a la plancha",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-plancha-55656.html"
+            },
+            {
+                "receta": "Receta de Salmón con quinoa",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-con-quinoa-53067.html"
+            },
+            {
+                "receta": "Receta de Salmón al pesto",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-pesto-53035.html"
+            },
+            {
+                "receta": "Receta de Salmón ahumado",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-ahumado-52611.html"
+            },
+            {
+                "receta": "Receta de Salmón a la miel",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-miel-31319.html"
+            },
+            {
+                "receta": "Receta de Salmon a la nata",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-nata-36990.html"
+            },
+            {
+                "receta": "Receta de Salmón al cilantro",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-cilantro-34471.html"
+            },
+            {
+                "receta": "Receta de salmon a la crema",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-crema-33707.html"
+            },
+            {
+                "receta": "Receta de Montadito de Salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-montadito-de-salmon-31789.html"
+            },
+            {
+                "receta": "Receta de Salmón Champagne",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-champagne-26544.html"
+            },
+            {
+                "receta": "Receta de Lasaña al salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-lasana-al-salmon-22404.html"
+            },
+            {
+                "receta": "Receta de Escalopes de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-escalopes-de-salmon-22207.html"
+            },
+            {
+                "receta": "Receta de Budín de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-budin-de-salmon-21986.html"
+            },
+            {
+                "receta": "Receta de Salmón en freidora de aire",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-freidora-de-aire-76612.html"
+            },
+            {
+                "receta": "Receta de Salmón en salsa verde",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-salsa-verde-75147.html"
+            },
+            {
+                "receta": "Receta de Ensalada de aguacate y salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-ensalada-de-aguacate-y-salmon-72825.html"
+            },
+            {
+                "receta": "Receta de Salmón al horno sin aceite",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-horno-sin-aceite-70524.html"
+            },
+            {
+                "receta": "Receta de Quiche de salmón y puerros",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-quiche-de-salmon-y-puerros-69609.html"
+            },
+            {
+                "receta": "Receta de Salmón a la naranja al horno",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-a-la-naranja-al-horno-67628.html"
+            },
+            {
+                "receta": "Receta de Tallarines con salsa de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-tallarines-con-salsa-de-salmon-67211.html"
+            },
+            {
+                "receta": "Receta de Salmón en papillote al horno",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-en-papillote-al-horno-66745.html"
+            },
+            {
+                "receta": "Receta de Paella de verduras y salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-paella-de-verduras-y-salmon-63881.html"
+            },
+            {
+                "receta": "Receta de Champiñones rellenos de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-champinones-rellenos-de-salmon-61684.html"
+            },
+            {
+                "receta": "Receta de Espaguetis con salmón y aguacate",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-espaguetis-con-salmon-y-aguacate-61277.html"
+            },
+            {
+                "receta": "Receta de Salmón al vapor en microondas",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-vapor-en-microondas-61264.html"
+            },
+            {
+                "receta": "Receta de Lasaña de berenjenas y salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-lasana-de-berenjenas-y-salmon-60987.html"
+            },
+            {
+                "receta": "Receta de Guacamole con salmón marinado",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-guacamole-con-salmon-marinado-60702.html"
+            },
+            {
+                "receta": "Receta de Sushi de salmón y Philadelphia",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-sushi-de-salmon-y-philadelphia-60587.html"
+            },
+            {
+                "receta": "Receta de Salmón al papillote con patatas",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-papillote-con-patatas-59207.html"
+            },
+            {
+                "receta": "Receta de Crepes salados de salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-crepes-salados-de-salmon-59027.html"
+            },
+            {
+                "receta": "Receta de Ensalada de salmón y mango",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-ensalada-de-salmon-y-mango-58971.html"
+            },
+            {
+                "receta": "Receta de Salmón con salsa teriyaki",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-con-salsa-teriyaki-58701.html"
+            },
+            {
+                "receta": "Receta de Salmón al horno con verduras",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-salmon-al-horno-con-verduras-58061.html"
+            },
+            {
+                "receta": "Receta de Sándwich de salmón y aguacate",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-sandwich-de-salmon-y-aguacate-58027.html"
+            },
+            {
+                "receta": "Receta de Penne al vodka con salmón",
+                "categoria": "web",
+                "tiempo": "N/A",
+                "dificultad": "N/A",
+                "similaridad": 0.0,
+                "url": "https://www.recetasgratis.net/receta-de-penne-al-vodka-con-salmon-57881.html"
+            }
+        ]
     }
 ]
